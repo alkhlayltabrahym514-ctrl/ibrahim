@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجع الجولف</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #00a34d;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: white;
+        }
+        .header {
+            background-color: #666;
+            padding: 10px;
+            color: white;
+        }
+        .header span {
+            color: yellow;
+            font-weight: bold;
+        }
+        .nav {
+            background-color: #4CAF50;
+            padding: 10px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 18px;
+        }
+        .content {
+            margin: 20px;
+            padding: 20px;
+        }
+        .footer {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+        }
+        .welcome-message {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <span>hall in one</span>
+    </div>
+    <div class="welcome-message">
+        مرحباً بكم في منتجع الجولف! استمتعوا بتجربة فريدة ومميزة
+    </div>
+    <div class="nav">
+        <a href="1.html">الصحة الرئيسية</a>
+        <a href="2.html">لمحة عنا</a>
+        <a href="3.html"> الحجوزات</a>
+        <a href="4.html"> الحزم والعروض</a>
+        <a href="5.html">متجر المحترفين</a>
+        <a href="6.html">الانشطة</a>
+         <a href="7.html">اتصل بنا</a>
+        <a href="8.html">الأسئلة الشائعة</a>
+    </div>
+   
+  <style>
+    
+
+    .offers-container {
+      display: flex;
+      justify-content: space-around;
+      margin: 20px;
+    }
+
+    .offer {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      width: 30%;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .offer:hover {
+      transform: scale(1.05);
+    }
+
+    .offer img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .offer h3 {
+      color: #333;
+      font-size: 22px;
+    }
+
+    .offer p {
+      color: #555;
+      font-size: 18px;
+    }
+
+    .offer button {
+      background-color: #ff5c5c;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    .offer button:hover {
+      background-color: #e44d4d;
+    }
+
+    .message {
+      display: none;
+      margin-top: 10px;
+      color: green;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="offers-container">
+    <div class="offer">
+      <img src="الصور/anahita-golf-spa-resort.jpg" alt="عرض 1">
+      <h3> خمس جولات</h3>
+      <p>اقامة كاملة لمدة خمس ليالٍ في جناح فاخر.
+        خمس جولات - 18 حفرة.
+        جولة واحدة مضمونة في ملعب *سي فيو* الشهير.
+        جلسة تدريب رقمية مجانية.</p>
+      <button onclick="showMessage(1)">اطلب العرض الآن</button>
+      <div class="message" id="message1">تم الطلب بنجاح!</div>
+    </div>
+
+    <div class="offer">
+      <img src="الصور/ce728949b20668032decc7842cadef4d_thumb.jpg" alt="عرض 2">
+      <h3>الجولة الثلاثية</h3>
+      <p>اقامة لمدة ليلتين في غرف مزودة مع وجبة الافطار.
+        ثلاث جولات - 18 حفرة تشمل خوض جولة واحدة في ملعب *سي فيو* الشهير (ان وجدت).
+        تأجير مجاني للعربات.
+        خصم 20% لمتجر المحترفين.</p>
+      <button onclick="showMessage(2)">اطلب العرض الآن</button>
+      <div class="message" id="message2">تم الطلب بنجاح!</div>
+    </div>
+
+    <div class="offer">
+      <img src="الصور/r7.png" alt="عرض 3">
+      <h3>استراحة استجمام</h3>
+      <p>اقامة لليلة واحدة مع وجبة افطار كاملة.
+        تناول العشاء في اي من مطاعم المنتجع.
+        الوصول الى الملاعب (تطبق الرسوم ويستبعد ملعب *سي فيو*).
+        تأجير نادي مجاني.</p>
+      <button onclick="showMessage(3)">اطلب العرض الآن</button>
+      <div class="message" id="message3">تم الطلب بنجاح!</div>
+    </div>
+  </div>
+
+  <script>
+    function showMessage(offerId) {
+     
+      let messages = document.querySelectorAll('.message');
+      messages.forEach(function(message) {
+        message.style.display = 'none';
+      });
+
+      document.getElementById('message' + offerId).style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
+
+</body>
+</html>

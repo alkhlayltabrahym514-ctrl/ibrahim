@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجع الجولف</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #00a34d;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: white;
+        }
+        .header {
+            background-color: #666;
+            padding: 10px;
+            color: white;
+        }
+        .header span {
+            color: yellow;
+            font-weight: bold;
+        }
+        .nav {
+            background-color: #4CAF50;
+            padding: 10px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 18px;
+        }
+        .content {
+            margin: 20px;
+            padding: 20px;
+        }
+        .footer {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+        }
+        .welcome-message {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <span>hall in one</span>
+    </div>
+    <div class="welcome-message">
+        مرحباً بكم في منتجع الجولف! استمتعوا بتجربة فريدة ومميزة
+    </div>
+    <div class="nav">
+        <a href="1.html">الصحة الرئيسية</a>
+        <a href="2.html">لمحة عنا</a>
+        <a href="3.html"> الحجوزات</a>
+        <a href="4.html"> الحزم والعروض</a>
+        <a href="5.html">متجر المحترفين</a>
+        <a href="6.html">الانشطة</a>
+         <a href="7.html">اتصل بنا</a>
+        <a href="8.html">الأسئلة الشائعة</a>
+    </div>
+    
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; }
+        .container { display: flex; flex-wrap: wrap; justify-content: center; }
+        .product { border: 1px solid #ddd; margin: 10px; padding: 15px; width: 200px; }
+        .product img { width: 100%; height: auto; }
+        .button { background-color: #4CAF50; color: white; padding: 10px; border: none; cursor: pointer; }
+        .button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+    <h1>خدماتنا</h1>
+    <div class="container" id="product-list"></div>
+
+    <script>
+        const products = [
+            { name: " ساحة تدريب مضاءة بالانوار الكشافة ", price: "100$", image: "الصور/r1.png" },
+            { name: " دروس الجولف ", price: "120$", image: "الصور/r2.png" },
+            { name: " التدريب الرقمي", price: "150$", image: "الصور/r5.png" },
+            { name: " خدمة المساعدة على حمل ادوات الجولف ", price: "180$", image: "الصور/r6.png" },
+           
+        ];
+
+        const productList = document.getElementById("product-list");
+        products.forEach(product => {
+            let productDiv = document.createElement("div");
+            productDiv.classList.add("product");
+            productDiv.innerHTML = `
+                <img src="${product.image}" alt="${product.name}">
+                <h3>${product.name}</h3>
+                <p>السعر: ${product.price}</p>
+                <button class="button" onclick="orderProduct('${product.name}')">طلب</button>
+            `;
+            productList.appendChild(productDiv);
+        });
+
+        function orderProduct(productName) {
+            alert(` تم طلب${productName}  `);
+        }
+    </script>
+</body>
+</html>
+
+    
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الأسئلة الشائعة - منتجع الجولف</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #00a34d;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: white;
+        }
+        .header {
+            background-color: #666;
+            padding: 10px;
+            color: white;
+        }
+        .header span {
+            color: yellow;
+            font-weight: bold;
+        }
+        .nav {
+            background-color: #4CAF50;
+            padding: 10px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 18px;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: 30px auto;
+            text-align: right;
+            background-color: #999;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .faq-item {
+            margin-bottom: 15px;
+        }
+        .faq-question {
+            background-color: #4CAF50;
+            padding: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .faq-answer {
+            background-color: #eee;
+            color: black;
+            padding: 10px;
+            margin-top: 5px;
+            display: none;
+            border-radius: 5px;
+        }
+    </style>
+    <script>
+        function toggleAnswer(id) {
+            const answer = document.getElementById(id);
+            answer.style.display = answer.style.display === "none" ? "block" : "none";
+        }
+    </script>
+</head>
+<body>
+
+    <div class="header">
+        <span>hall in one</span>
+    </div>
+
+    <div class="nav">
+        <a href="1.html">الصفحة الرئيسية</a>
+        <a href="2.html">لمحة عنا</a>
+        <a href="3.html">الحجوزات</a>
+        <a href="4.html">الحزم والعروض</a>
+        <a href="5.html">متجر المحترفين</a>
+        <a href="6.html">الأنشطة</a>
+        <a href="7.html">اتصل بنا</a>
+        <a href="8.html">الأسئلة الشائعة</a>
+    </div>
+
+    <div class="faq-container">
+        <h2 style="text-align:center;">الأسئلة الشائعة (FAQ)</h2>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('a1')">ما هي أنواع الحجوزات التي يمكنني القيام بها عبر الموقع؟</div>
+            <div class="faq-answer" id="a1">
+                يمكن حجز ملاعب الجولف الثلاثة، بالإضافة إلى حجز الفنادق وطلب الطعام والمشروبات من المطاعم والمقاهي المتاحة عبر الموقع.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('a2')">هل يدعم الموقع استخدام الأجهزة المحمولة؟</div>
+            <div class="faq-answer" id="a2">
+                نعم، تم تصميم الموقع بواجهة سهلة الاستخدام ومتجاوبة تدعم أجهزة الهواتف المحمولة وأجهزة الكمبيوتر لتوفير تجربة مستخدم مريحة وسريعة.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('a3')">كيف يمكنني الاستفادة من الحزم والعروض المتوفرة؟</div>
+            <div class="faq-answer" id="a3">
+                يوفر الموقع قسم خاص بالحزم والعروض المخصصة للمستخدمين، حيث يتم تحديث الأسعار والعروض بشكل دوري لتلبية احتياجات العملاء وتقديم أفضل الخيارات.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('a4')">ما هو محتوى متجر المحترفين في الموقع؟</div>
+            <div class="faq-answer" id="a4">
+                متجر المحترفين يوفر معدات الجولف مثل المضارب والكرات وغيرها من الأدوات التي يحتاجها اللاعبون، مع إمكانية الشراء عبر الموقع.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('a5')">ما هي الأنشطة المتاحة في منتجع الجولف؟</div>
+            <div class="faq-answer" id="a5">
+                يشمل الموقع قسم خاص بالأنشطة مثل ساحات تدريب مضاءة، أنشطة كشافة، وخدمات مساعدة مثل حمل أدوات الجولف لضمان تجربة متكاملة للزوار.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('a6')">هل تم اختبار الموقع على أجهزة ومتصفحات مختلفة؟</div>
+            <div class="faq-answer" id="a6">
+                نعم، تم اختبار الموقع على عدة أجهزة مختلفة مثل الحواسيب والهواتف الذكية والأجهزة اللوحية، بالإضافة إلى المتصفحات الشهيرة مثل Chrome وFirefox وEdge، وتم التأكد من توافقه وسهولة استخدامه.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('a7')">هل يتم تحديث المعلومات والأسعار بشكل مستمر؟</div>
+            <div class="faq-answer" id="a7">
+                نعم، الموقع يدعم تحديث المعلومات والأسعار الخاصة بالعروض والخدمات بشكل دوري لضمان تقديم أفضل تجربة وخيارات للمستخدمين.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('a8')">كيف يمكنني التواصل مع دعم العملاء؟</div>
+            <div class="faq-answer" id="a8">
+                يمكنك التواصل معنا من خلال صفحة "اتصل بنا" حيث تتوفر جميع معلومات الاتصال ونموذج التواصل المباشر لتلقي استفساراتك ومساعدتك بسرعة.
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+</html>
